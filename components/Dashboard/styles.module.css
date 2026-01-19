@@ -294,15 +294,23 @@
 }
 
 .tableHeader:nth-child(2) {
-  width: 316px;
+  width: 200px;
 }
 
 .tableHeader:nth-child(3) {
-  width: 150px;
+  width: 180px;
 }
 
 .tableHeader:nth-child(4) {
-  width: 358px;
+  width: 120px;
+}
+
+.tableHeader:nth-child(5) {
+  width: 120px;
+}
+
+.tableHeader:nth-child(6) {
+  width: 150px;
 }
 
 .tableRow {
@@ -322,6 +330,68 @@
   font-weight: 400;
   line-height: 22px;
   letter-spacing: -0.32px;
+}
+
+/* Tab Styles */
+.tabHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.tabTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.56px;
+  margin: 0;
+}
+
+/* Status Badge */
+.statusBadge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.28px;
+  white-space: nowrap;
+}
+
+.statusActive {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.statusInactive {
+  background: #FEE2E2;
+  color: #7F1D1D;
+}
+
+/* Empty State */
+.emptyState {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  background: #FFF;
+  border-radius: 12px;
+  padding: 40px;
+}
+
+.emptyStateText {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.36px;
+  margin: 0;
 }
 
 /* Responsive adjustments */
